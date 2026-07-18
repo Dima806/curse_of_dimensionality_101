@@ -1,0 +1,51 @@
+[
+  {
+    "total_dim": 5,
+    "n_noise_features": 0,
+    "knn_accuracy": 0.9875,
+    "rf_accuracy": 0.9708333333333333,
+    "chance": 0.3333333333333333
+  },
+  {
+    "total_dim": 10,
+    "n_noise_features": 5,
+    "knn_accuracy": 0.9791666666666666,
+    "rf_accuracy": 0.9708333333333333,
+    "chance": 0.3333333333333333
+  },
+  {
+    "total_dim": 20,
+    "n_noise_features": 15,
+    "knn_accuracy": 0.9708333333333333,
+    "rf_accuracy": 0.9666666666666667,
+    "chance": 0.3333333333333333
+  },
+  {
+    "total_dim": 50,
+    "n_noise_features": 45,
+    "knn_accuracy": 0.9125,
+    "rf_accuracy": 0.9666666666666667,
+    "chance": 0.3333333333333333
+  },
+  {
+    "total_dim": 100,
+    "n_noise_features": 95,
+    "knn_accuracy": 0.8541666666666666,
+    "rf_accuracy": 0.9458333333333333,
+    "chance": 0.3333333333333333
+  },
+  {
+    "total_dim": 200,
+    "n_noise_features": 195,
+    "knn_accuracy": 0.825,
+    "rf_accuracy": 0.9416666666666667,
+    "chance": 0.3333333333333333
+  },
+  {
+    "total_dim": 500,
+    "n_noise_features": 495,
+    "knn_accuracy": 0.625,
+    "rf_accuracy": 0.8625,
+    "chance": 0.3333333333333333
+  }
+]

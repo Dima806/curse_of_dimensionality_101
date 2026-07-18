@@ -1,0 +1,9 @@
+{
+  "checklist": [
+    "Estimate intrinsic dimension before trusting any distance-based method.",
+    "If intrinsic dimension is high: reduce dimensions (PCA/UMAP) or use tree ensembles.",
+    "Prefer cosine to Euclidean for high-dimensional sparse data.",
+    "Do not pad models with weak features expecting help.",
+    "Run near_far_ratio_matrix(X) on your matrix: near 1.0 => distances are meaningless."
+  ]
+}

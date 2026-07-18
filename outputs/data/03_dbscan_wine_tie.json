@@ -1,0 +1,7 @@
+{
+  "dbscan_ari_baseline": 0.888773443675742,
+  "dbscan_ari_after_noise": 0.0,
+  "dbscan_eps_fixed": 1.5616463725958005,
+  "kmeans_ari_after_noise": 0.9925140860476204,
+  "note": "DBSCAN collapses from a strong baseline to ~0 the instant noise is added, because a radius tuned in low dimensions is meaningless once distances concentrate. This is the geometry behind the Wine 0.00 result."
+}

@@ -1,0 +1,16 @@
+{
+  "notebook": "01_distance_concentration",
+  "title": "Distance Concentration",
+  "metrics": {
+    "ratio_at_2": 0.02537821496781874,
+    "ratio_at_1000": 0.9024602852530204,
+    "contrast_at_2": 64.67909696746698,
+    "contrast_at_1000": 0.10819009230413865
+  },
+  "takeaways": [
+    "The near/far distance ratio climbs from ~0.03 at dim=2 to ~0.90 at dim=1000.",
+    "It keeps rising toward 1.0 (>0.95 by a few thousand dimensions) for uniform data.",
+    "Relative contrast collapses from tens to ~0.1: distances stop carrying information.",
+    "Every distance-based method (kNN, k-means, DBSCAN, anomaly detection) inherits this."
+  ]
+}

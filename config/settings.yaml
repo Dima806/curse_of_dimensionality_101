@@ -1,0 +1,38 @@
+# Global configuration for curse_of_dimensionality_101.
+# Loaded by src/config.py (pydantic-settings). Kept small so every notebook
+# runs in < 4 minutes on a 2-CPU / 8 GB Codespace.
+
+seed: 42
+
+# Dimensions swept by the geometry demonstrations (concentration, angles).
+# Log-spaced-ish ladder from "distance is meaningful" up to "distance is dead".
+dimensions: [2, 3, 5, 10, 20, 50, 100, 200, 500, 1000]
+
+# Sample sizes. n_points is the reference cloud; n_queries query points are
+# each measured against it. Kept modest: cost is O(n_points * n_queries * dim).
+n_points: 500
+n_queries: 200
+
+# Monte-Carlo sample count for volume estimation (sphere-in-cube, shell).
+n_monte_carlo: 50000
+
+# Number of random vectors used for the pairwise-angle distribution.
+n_vectors: 500
+
+# Dimensions probed for the closed-form-vs-Monte-Carlo volume check.
+volume_check_dims: [2, 3, 10, 20]
+
+# Impact experiments: fixed signal, growing noise padding.
+impact:
+  n_samples: 800
+  n_signal_features: 5     # true signal lives in this many dims
+  n_classes: 3
+  n_clusters: 3
+  class_sep: 2.0           # classification: sklearn make_classification separation
+  separation: 4.5          # clustering: blob-centre distance from origin (signal SNR)
+  cluster_std: 1.0
+  eps_factor: 1.3          # DBSCAN baseline eps = median kNN dist * eps_factor
+  # total dimension = n_signal_features + noise; noise ladder below
+  noise_dims: [0, 5, 15, 45, 95, 195, 495]
+  knn_k: 5
+  test_size: 0.3

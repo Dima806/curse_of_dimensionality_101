@@ -1,0 +1,17 @@
+{
+  "notebook": "05_escaping_the_curse",
+  "title": "Escaping the Curse",
+  "metrics": {
+    "ambient_dim": 64,
+    "intrinsic_dim_low": 8.801891583678524,
+    "intrinsic_dim_high": 8.833945803459159,
+    "near_far_ambient": 0.2502459534834191,
+    "near_far_pca10": 0.1472924384854018
+  },
+  "takeaways": [
+    "Handwritten digits have ambient dimension 64 but intrinsic dimension well below ~15.",
+    "Two principal components already reveal class structure; the data lives on a manifold.",
+    "Cosine and fractional distances concentrate more slowly, softening (not solving) the curse.",
+    "Reducing to the intrinsic dimension restores distance contrast (lower near/far ratio)."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "notebook": "06_practical_checklist",
+  "title": "Practical Checklist",
+  "metrics": {
+    "near_far_digits": 0.2502459534834191,
+    "near_far_pure_noise_500d": 0.8450674492430227,
+    "knn_accuracy_after_noise": 0.625,
+    "rf_accuracy_after_noise": 0.8625
+  },
+  "checklist": [
+    "Estimate intrinsic dimension before trusting any distance-based method.",
+    "If intrinsic dimension is high: reduce dimensions (PCA/UMAP) or use tree ensembles.",
+    "Prefer cosine to Euclidean for high-dimensional sparse data.",
+    "Do not pad models with weak features expecting help.",
+    "Run near_far_ratio_matrix(X) on your matrix: near 1.0 => distances are meaningless."
+  ],
+  "takeaways": [
+    "The near/far ratio is a one-number test of whether distance still carries information.",
+    "Real data (digits) has low intrinsic dimension, so it is far less cursed than 500 noise dims.",
+    "Random forests keep ~0.83 accuracy under heavy noise where kNN falls toward chance.",
+    "The fix is always the intrinsic representation, or a method that never measures distance."
+  ]
+}

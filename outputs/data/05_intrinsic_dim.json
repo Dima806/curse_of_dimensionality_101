@@ -1,0 +1,10 @@
+{
+  "ambient": 64.0,
+  "mle": 8.801891583678524,
+  "twonn": 8.833945803459159,
+  "id_low": 8.801891583678524,
+  "id_high": 8.833945803459159,
+  "near_far_ratio_ambient_64d": 0.2502459534834191,
+  "near_far_ratio_pca_10d": 0.1472924384854018,
+  "umap_status": "umap not installed, skipped (umap-learn is not installed. Install it with: uv sync --all-extras --group umap)"
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "dim": 2,
+    "closed_form": 0.7853981633974483,
+    "monte_carlo": 0.78356
+  },
+  {
+    "dim": 3,
+    "closed_form": 0.523598775598299,
+    "monte_carlo": 0.52076
+  },
+  {
+    "dim": 4,
+    "closed_form": 0.30842513753404244,
+    "monte_carlo": 0.30992
+  },
+  {
+    "dim": 5,
+    "closed_form": 0.1644934066848226,
+    "monte_carlo": 0.1654
+  },
+  {
+    "dim": 6,
+    "closed_form": 0.08074551218828083,
+    "monte_carlo": 0.08082
+  },
+  {
+    "dim": 8,
+    "closed_form": 0.01585434424381551,
+    "monte_carlo": 0.0164
+  },
+  {
+    "dim": 10,
+    "closed_form": 0.00249039457019272,
+    "monte_carlo": 0.00258
+  },
+  {
+    "dim": 15,
+    "closed_form": 1.1640725122781519e-05,
+    "monte_carlo": 0.0
+  },
+  {
+    "dim": 20,
+    "closed_form": 2.461136950494197e-08,
+    "monte_carlo": 0.0
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "dim": 2,
+    "near_far_ratio": 0.02537821496781874,
+    "relative_contrast": 64.67909696746698
+  },
+  {
+    "dim": 3,
+    "near_far_ratio": 0.06776039904441267,
+    "relative_contrast": 17.55407551468394
+  },
+  {
+    "dim": 5,
+    "near_far_ratio": 0.1450985047316219,
+    "relative_contrast": 6.429882877767583
+  },
+  {
+    "dim": 10,
+    "near_far_ratio": 0.2993308675422485,
+    "relative_contrast": 2.4110785331526494
+  },
+  {
+    "dim": 20,
+    "near_far_ratio": 0.4602157666723996,
+    "relative_contrast": 1.1912057912839629
+  },
+  {
+    "dim": 50,
+    "near_far_ratio": 0.622593119057032,
+    "relative_contrast": 0.6098525620657117
+  },
+  {
+    "dim": 100,
+    "near_far_ratio": 0.7195157959510795,
+    "relative_contrast": 0.39163935955585627
+  },
+  {
+    "dim": 200,
+    "near_far_ratio": 0.7917214581311295,
+    "relative_contrast": 0.2636239227673818
+  },
+  {
+    "dim": 500,
+    "near_far_ratio": 0.8635711125489771,
+    "relative_contrast": 0.15822298000393759
+  },
+  {
+    "dim": 1000,
+    "near_far_ratio": 0.9024602852530204,
+    "relative_contrast": 0.10819009230413865
+  }
+]

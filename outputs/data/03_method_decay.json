@@ -1,0 +1,51 @@
+[
+  {
+    "total_dim": 5,
+    "n_noise_features": 0,
+    "knn_accuracy": 0.9875,
+    "kmeans_ari": 1.0,
+    "dbscan_ari": 0.888773443675742
+  },
+  {
+    "total_dim": 10,
+    "n_noise_features": 5,
+    "knn_accuracy": 0.9791666666666666,
+    "kmeans_ari": 0.9962500118508789,
+    "dbscan_ari": 0.0
+  },
+  {
+    "total_dim": 20,
+    "n_noise_features": 15,
+    "knn_accuracy": 0.9708333333333333,
+    "kmeans_ari": 0.9962500118508789,
+    "dbscan_ari": 0.0
+  },
+  {
+    "total_dim": 50,
+    "n_noise_features": 45,
+    "knn_accuracy": 0.9125,
+    "kmeans_ari": 0.9962500118508789,
+    "dbscan_ari": 0.0
+  },
+  {
+    "total_dim": 100,
+    "n_noise_features": 95,
+    "knn_accuracy": 0.8541666666666666,
+    "kmeans_ari": 1.0,
+    "dbscan_ari": 0.0
+  },
+  {
+    "total_dim": 200,
+    "n_noise_features": 195,
+    "knn_accuracy": 0.825,
+    "kmeans_ari": 0.9962500118508789,
+    "dbscan_ari": 0.0
+  },
+  {
+    "total_dim": 500,
+    "n_noise_features": 495,
+    "knn_accuracy": 0.625,
+    "kmeans_ari": 0.9925140860476204,
+    "dbscan_ari": 0.0
+  }
+]

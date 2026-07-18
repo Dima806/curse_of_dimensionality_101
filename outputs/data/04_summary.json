@@ -1,0 +1,15 @@
+{
+  "notebook": "04_the_data_you_need",
+  "title": "The Data You Need",
+  "metrics": {
+    "points_needed_20d": 1e+20,
+    "excess_nll_2d": 0.024308526413747256,
+    "excess_nll_50d": 7.7777394438286365
+  },
+  "takeaways": [
+    "Holding 10 samples per axis needs 10^dim points: 10^20 by 20 dimensions.",
+    "KDE's excess error over the true model climbs steadily with dimension at fixed n.",
+    "'More features' and 'more data' are not interchangeable; features raise the data bill.",
+    "Deep learning escapes by learning low-dimensional representations, not by brute force."
+  ]
+}

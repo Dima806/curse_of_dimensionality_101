@@ -1,0 +1,17 @@
+{
+  "notebook": "03_where_methods_break",
+  "title": "Where Methods Break",
+  "metrics": {
+    "knn_accuracy_baseline": 0.9875,
+    "knn_accuracy_after_noise": 0.625,
+    "dbscan_ari_baseline": 0.888773443675742,
+    "dbscan_ari_after_noise": 0.0,
+    "kmeans_ari_after_noise": 0.9925140860476204
+  },
+  "takeaways": [
+    "Signal held fixed in 5 dims; padding with noise features degrades the methods anyway.",
+    "kNN accuracy falls toward chance; DBSCAN ARI collapses from ~0.9 to ~0.",
+    "k-means with known k resists isotropic noise, so DBSCAN is the fragile one.",
+    "Adding weak features can actively hurt: geometry degrades faster than information accrues."
+  ]
+}

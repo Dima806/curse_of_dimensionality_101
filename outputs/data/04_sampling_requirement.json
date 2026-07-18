@@ -1,0 +1,44 @@
+[
+  {
+    "dim": 1,
+    "points_per_axis": 10,
+    "points_needed": 10.0,
+    "log10_points": 1.0
+  },
+  {
+    "dim": 2,
+    "points_per_axis": 10,
+    "points_needed": 100.0,
+    "log10_points": 2.0
+  },
+  {
+    "dim": 3,
+    "points_per_axis": 10,
+    "points_needed": 1000.0,
+    "log10_points": 3.0
+  },
+  {
+    "dim": 5,
+    "points_per_axis": 10,
+    "points_needed": 100000.0,
+    "log10_points": 5.0
+  },
+  {
+    "dim": 10,
+    "points_per_axis": 10,
+    "points_needed": 10000000000.0,
+    "log10_points": 10.0
+  },
+  {
+    "dim": 15,
+    "points_per_axis": 10,
+    "points_needed": 1000000000000000.0,
+    "log10_points": 15.0
+  },
+  {
+    "dim": 20,
+    "points_per_axis": 10,
+    "points_needed": 1e+20,
+    "log10_points": 20.0
+  }
+]

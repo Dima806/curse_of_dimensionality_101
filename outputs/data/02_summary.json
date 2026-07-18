@@ -1,0 +1,18 @@
+{
+  "notebook": "02_volume_in_high_dimensions",
+  "title": "Volume in High Dimensions",
+  "metrics": {
+    "sphere_in_cube_10d": 0.00249039457019272,
+    "sphere_in_cube_20d": 2.461136950494197e-08,
+    "shell_rel_width_2d": 0.5289385571430346,
+    "shell_rel_width_1000d": 0.02244397537450034,
+    "mean_angle_1000d": 89.99439624799298,
+    "angle_std_1000d": 1.8053047427182067
+  },
+  "takeaways": [
+    "The inscribed-sphere volume is ~0.25% of the cube at 10D and ~0 by 20D: cubes are all corners.",
+    "A high-dimensional Gaussian's mass lives in a thin shell at radius ~sqrt(dim), not at the centre.",
+    "Random high-dimensional vectors are nearly orthogonal; the angle spread collapses toward 0.",
+    "Your data does not live where low-dimensional intuition says it does."
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "ratio_at_dim_2": 0.013080035603346321,
+  "ratio_at_dim_1000": 0.90076979038897,
+  "interpretation": "At dim=2 the nearest point is far closer than the farthest; at dim=1000 they are almost the same distance away."
+}

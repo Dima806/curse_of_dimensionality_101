@@ -1,0 +1,51 @@
+[
+  {
+    "total_dim": 5,
+    "n_noise_features": 0,
+    "dbscan_eps": 1.5616463725958005,
+    "kmeans_ari": 1.0,
+    "dbscan_ari": 0.888773443675742
+  },
+  {
+    "total_dim": 10,
+    "n_noise_features": 5,
+    "dbscan_eps": 1.5616463725958005,
+    "kmeans_ari": 0.9962500118508789,
+    "dbscan_ari": 0.0
+  },
+  {
+    "total_dim": 20,
+    "n_noise_features": 15,
+    "dbscan_eps": 1.5616463725958005,
+    "kmeans_ari": 0.9962500118508789,
+    "dbscan_ari": 0.0
+  },
+  {
+    "total_dim": 50,
+    "n_noise_features": 45,
+    "dbscan_eps": 1.5616463725958005,
+    "kmeans_ari": 0.9962500118508789,
+    "dbscan_ari": 0.0
+  },
+  {
+    "total_dim": 100,
+    "n_noise_features": 95,
+    "dbscan_eps": 1.5616463725958005,
+    "kmeans_ari": 1.0,
+    "dbscan_ari": 0.0
+  },
+  {
+    "total_dim": 200,
+    "n_noise_features": 195,
+    "dbscan_eps": 1.5616463725958005,
+    "kmeans_ari": 0.9962500118508789,
+    "dbscan_ari": 0.0
+  },
+  {
+    "total_dim": 500,
+    "n_noise_features": 495,
+    "dbscan_eps": 1.5616463725958005,
+    "kmeans_ari": 0.9925140860476204,
+    "dbscan_ari": 0.0
+  }
+]
